@@ -21,8 +21,11 @@ How it works (Based on Damaris' flow):
     |
 [Write in Memory] <-- Stimuli saved, no use right now, but will be useful when RL is involved
 
-Note: Threshold is a static number (3.5) so if Cortisol > 3.5, context gate opens
 
+Notes: 
+- Threshold is a static number (3.5) so if Cortisol > 3.5, context gate opens
+- Prediction error is calculated using suprisal formula (-logP(X))
+- P(X) is found via dirichlet mean relative to stimuli
 ```
 
 # Observation
