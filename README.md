@@ -142,5 +142,6 @@ iteration stimuli  surprise  somatic  context_gate
 ----------------------------------------------
 Stored 26/100 events: [6, 4, 5, 1, 10, 0, 0, 2, 8, 1, 1, 7, 10, 7, 6, 1, 10, 0, 10, 10, 9, 0, 8, 10, 1, 10]
 
+[4, 5, 1, 0, 1, 1, 2, 2, 2, 1, 7] <-- This is a count on how much the stimuli is stored in memory
 ```
 
